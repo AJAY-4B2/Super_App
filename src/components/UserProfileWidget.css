@@ -1,0 +1,73 @@
+.upw { height: 100%; display: flex; flex-direction: column; gap: 16px; }
+
+.upw-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.upw-avatar {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, var(--accent), #a78bfa);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  color: #fff;
+  flex-shrink: 0;
+  box-shadow: 0 4px 16px var(--accent-glow);
+}
+
+.upw-name {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.upw-username {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.upw-divider {
+  height: 1px;
+  background: var(--border);
+}
+
+.upw-info { display: flex; flex-direction: column; gap: 12px; }
+
+.upw-info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.upw-info-icon { font-size: 16px; margin-top: 2px; }
+
+.upw-info-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 2px;
+}
+
+.upw-info-value {
+  font-size: 13px;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.upw-cats-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 10px;
+}
+
+.upw-cats { display: flex; flex-wrap: wrap; gap: 6px; }

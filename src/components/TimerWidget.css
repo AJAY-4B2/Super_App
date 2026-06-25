@@ -1,0 +1,117 @@
+.tw { height: 100%; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+
+.tw-alert {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: var(--radius-sm);
+  padding: 10px 16px;
+  color: var(--success);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  width: 100%;
+  animation: pulseAlert 1s ease infinite alternate;
+}
+
+@keyframes pulseAlert {
+  from { opacity: 0.7; }
+  to { opacity: 1; }
+}
+
+.tw-circle-wrap {
+  position: relative;
+  width: 130px;
+  height: 130px;
+}
+
+.tw-time-display {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tw-time {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.tw-time-placeholder { color: var(--text-muted); font-size: 16px; }
+
+.tw-inputs {
+  display: flex;
+  gap: 10px;
+}
+
+.tw-input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.tw-input-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.tw-input {
+  width: 60px;
+  padding: 8px 4px;
+  text-align: center;
+  background: var(--bg-secondary);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.tw-input:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.tw-input::-webkit-inner-spin-button,
+.tw-input::-webkit-outer-spin-button { -webkit-appearance: none; }
+
+.tw-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.tw-btn { padding: 10px 28px; }
+.tw-btn-sm { padding: 8px 16px; font-size: 13px; }
+
+.tw-presets {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tw-preset {
+  padding: 5px 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.tw-preset:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-light);
+}

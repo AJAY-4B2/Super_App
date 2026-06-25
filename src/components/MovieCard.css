@@ -1,0 +1,89 @@
+.movie-card {
+  cursor: pointer;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  outline: none;
+}
+
+.movie-card:hover, .movie-card:focus-visible {
+  transform: scale(1.04) translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.5), 0 0 0 1px var(--accent);
+  border-color: var(--accent);
+}
+
+.movie-card-img-wrap {
+  position: relative;
+  aspect-ratio: 2/3;
+  overflow: hidden;
+}
+
+.movie-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.movie-card:hover .movie-card-img { transform: scale(1.08); }
+
+.movie-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.85) 40%, transparent);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: var(--transition);
+  gap: 8px;
+}
+
+.movie-card:hover .movie-card-overlay { opacity: 1; }
+
+.movie-card-play {
+  width: 44px;
+  height: 44px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  box-shadow: 0 4px 16px var(--accent-glow);
+  transform: scale(0.8);
+  transition: transform 0.3s;
+}
+
+.movie-card:hover .movie-card-play { transform: scale(1); }
+
+.movie-card-view {
+  font-size: 11px;
+  color: rgba(255,255,255,0.9);
+  font-weight: 500;
+}
+
+.movie-card-info {
+  padding: 10px 10px 12px;
+}
+
+.movie-card-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.4;
+}
+
+.movie-card-year {
+  font-size: 11px;
+  color: var(--text-muted);
+}
